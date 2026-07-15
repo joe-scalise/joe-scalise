@@ -2,7 +2,7 @@
 
 Engineering leader and hands-on builder focused on AI-native developer tools, CI/CD systems, and whatever else is fun or useful.
 
-## What I'm focused on:
+## What I'm working on:
 
 - **[AetherCI](https://aetherci.com)** — Enterprise SaaS for AI-assisted CI/CD failure analysis, root-cause discovery, and suggested fixes.
 - **[Flow](https://flow-budget-app.netlify.app)** — Personal budgeting application for importing transaction data and organizing a monthly plan around Needs, Save, and Flex.
